@@ -7,6 +7,7 @@
   --cobre-oscuro: #86624A;
   --texto: #1F2622;
   --texto-suave: #4A544E;
+  --cobre-texto: #7A5A43; /* cobre para texto pequeño sobre arena: 5.11:1 */
   /* Una sola familia en tres registros: derecho (serif), reflexión (sans), tecnología (mono). */
   --serif: "IBM Plex Serif", Georgia, serif;
   --sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -33,6 +34,13 @@ p { margin: 0 0 1em; }
 a { color: var(--cobre-oscuro); }
 a:focus-visible { outline: 3px solid var(--cobre); outline-offset: 3px; }
 
+/* Saltar al contenido: oculto hasta recibir el foco con el teclado */
+.saltar {
+  position: absolute; left: 1rem; top: -4rem; z-index: 20;
+  background: var(--crema); color: var(--verde); padding: .6rem 1rem; border-radius: 6px; font-weight: 600;
+}
+.saltar:focus { top: 1rem; }
+
 /* Barra */
 .barra {
   position: sticky; top: 0; z-index: 10;
@@ -40,12 +48,12 @@ a:focus-visible { outline: 3px solid var(--cobre); outline-offset: 3px; }
   padding: .9rem max(1.25rem, calc((100% - var(--ancho)) / 2));
   background: var(--verde);
 }
-.barra-nombre { font-family: var(--serif); font-weight: 700; font-size: 1.2rem; color: var(--crema); text-decoration: none; }
+.barra-nombre { font-family: var(--serif); font-weight: 600; font-size: 1.2rem; color: var(--crema); text-decoration: none; }
 .barra-menu { display: flex; gap: 1.4rem; align-items: center; flex-wrap: wrap; }
 .barra-menu a { color: var(--arena); text-decoration: none; font-size: .95rem; font-weight: 500; }
 .barra-menu a:hover { color: #fff; }
-.barra-menu .barra-contacto { background: var(--cobre); color: #fff; padding: .4rem .9rem; border-radius: 6px; }
-.barra-menu .barra-contacto:hover { background: var(--cobre-oscuro); }
+.barra-menu .barra-contacto { background: var(--cobre-oscuro); color: #fff; padding: .4rem .9rem; border-radius: 6px; }
+.barra-menu .barra-contacto:hover { background: #6E503C; }
 
 /* Portada */
 .portada {
@@ -56,6 +64,7 @@ a:focus-visible { outline: 3px solid var(--cobre); outline-offset: 3px; }
 .etiqueta { font-family: var(--mono); text-transform: uppercase; letter-spacing: .08em; font-size: .8rem; font-weight: 500; color: var(--cobre-oscuro); }
 .portada-lema { font-family: var(--serif); font-size: 1.45rem; color: var(--verde-claro); line-height: 1.4; }
 .portada-texto > p:not(.etiqueta):not(.portada-lema) { color: var(--texto-suave); }
+.portada > * { min-width: 0; }
 .portada-foto { border-radius: 10px; box-shadow: 0 18px 40px rgba(44, 57, 48, .22); aspect-ratio: 3 / 4; object-fit: cover; }
 
 .botones { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.6rem; }
@@ -97,7 +106,7 @@ a:focus-visible { outline: 3px solid var(--cobre); outline-offset: 3px; }
   content: ""; position: absolute; left: -9px; top: .45rem;
   width: 15px; height: 15px; border-radius: 50%; background: var(--crema); border: 3px solid var(--cobre);
 }
-.fecha { font-family: var(--mono); font-weight: 500; letter-spacing: .04em; color: var(--cobre-oscuro); }
+.fecha { font-family: var(--mono); font-weight: 500; letter-spacing: .04em; color: var(--cobre-texto); }
 
 /* Formación y academia */
 .columnas { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; }
@@ -118,10 +127,18 @@ a:focus-visible { outline: 3px solid var(--cobre); outline-offset: 3px; }
 
 /* Celular y tableta */
 @media (max-width: 860px) {
-  .barra { flex-direction: column; gap: .5rem; position: static; }
-  .barra-menu { justify-content: center; gap: .9rem; }
-  .portada { grid-template-columns: 1fr; padding-top: 2.5rem; gap: 2rem; }
-  .portada-foto { max-width: 340px; margin: 0 auto; order: -1; }
+  .barra { flex-direction: column; gap: .1rem; position: static; padding-top: .5rem; padding-bottom: .4rem; }
+  .barra-menu { justify-content: center; gap: 0 .35rem; }
+  /* Área táctil de 44 px para el dedo */
+  .barra-nombre, .barra-menu a { display: inline-flex; align-items: center; min-height: 44px; }
+  .barra-menu a { padding: 0 .45rem; }
+  .barra-menu .barra-contacto { padding: 0 .9rem; }
+  .portada { grid-template-columns: 1fr; padding-top: 1.75rem; gap: 2rem; }
+  /* Texto primero; los botones suben junto a la frase para quedar en la primera pantalla */
+  .portada-texto { display: flex; flex-direction: column; }
+  .portada-texto .botones { order: 1; margin: 0 0 1.5rem; }
+  .portada-texto > p:not(.etiqueta):not(.portada-lema) { order: 2; }
+  .portada-foto { width: 100%; max-width: 340px; margin: 0 auto; }
   .tarjetas, .columnas, .academia, .puente { grid-template-columns: 1fr; }
   .linea li { grid-template-columns: 1fr; gap: .1rem; }
   .academia-fotos img:last-child { max-height: 420px; }
