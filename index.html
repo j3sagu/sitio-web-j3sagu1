@@ -189,7 +189,7 @@
       <h2>Conversemos</h2>
       <p>Cuénteme brevemente qué necesita su organización y le responderé por correo.</p>
       <div class="botones">
-        <a class="boton boton-principal" href="mailto:jesagu@gmail.com">jesagu@gmail.com</a>
+        <a class="boton boton-principal" id="correo" href="#contacto" data-u="jesagu" data-d="gmail.com">jesagu [arroba] gmail.com</a>
         <a class="boton" href="https://www.linkedin.com/in/jesagu/" target="_blank" rel="noopener">LinkedIn</a>
         <a class="boton" href="https://www.facebook.com/JesusSantillanOficial/" target="_blank" rel="noopener">Facebook</a>
       </div>
@@ -200,5 +200,15 @@
   <footer class="pie">
     <p>© 2026 Jesús Santillán Gutiérrez</p>
   </footer>
+  <script>
+    /* El correo se arma en el navegador: los robots que recolectan direcciones en el código no lo encuentran completo. */
+    (function () {
+      var a = document.getElementById('correo');
+      if (!a) return;
+      var correo = a.dataset.u + '@' + a.dataset.d;
+      a.href = 'mailto:' + correo;
+      a.textContent = correo;
+    })();
+  </script>
 </body>
 </html>
