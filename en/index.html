@@ -20,7 +20,7 @@
   <link rel="alternate" hreflang="es-MX" href="https://sitio-web-j3sagu1.vercel.app/">
   <link rel="alternate" hreflang="en" href="https://sitio-web-j3sagu1.vercel.app/en/">
   <link rel="alternate" hreflang="x-default" href="https://sitio-web-j3sagu1.vercel.app/">
-  <meta name="theme-color" content="#2C3930">
+  <meta name="theme-color" content="#18201B">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="icon" href="../img/icono-180.png" type="image/png" sizes="180x180">
   <link rel="apple-touch-icon" href="../img/icono-180.png">
@@ -47,84 +47,105 @@
   <link rel="stylesheet" href="../styles/style.css">
 </head>
 <body>
+  <div class="aviso-idioma" id="aviso-idioma" lang="es" data-sugiere="es" data-actual="en" hidden>
+    <p>Este sitio también está en español.</p>
+    <a href="../" hreflang="es-MX">Leer en español</a>
+    <button type="button" id="aviso-cerrar" aria-label="Cerrar el aviso y seguir en inglés">Seguir en inglés</button>
+  </div>
   <a class="saltar" href="#contenido">Skip to content</a>
   <header class="barra">
     <a class="barra-nombre" href="#inicio">Jesús Santillán</a>
     <nav class="barra-menu" aria-label="Sections">
       <a href="#servicios">How I can help</a>
       <a href="#trayectoria">Experience</a>
-      <a href="#formacion">Education</a>
-      <a href="#academia">Academia</a>
+      <a href="#publicaciones">Publications</a>
       <a href="../" hreflang="es-MX" lang="es">Español</a>
-      <a href="#contacto" class="barra-contacto">Contact</a>
+      <a href="#contacto">Contact</a>
     </nav>
   </header>
 
   <main id="contenido">
-    <section id="inicio" class="portada">
+    <section id="inicio" class="portada sobre-oscuro">
+      <img class="portada-foto" src="../img/morelia.jpg" width="1400" height="933" alt="Jesús Santillán Gutiérrez in front of Morelia Cathedral" fetchpriority="high">
       <div class="portada-texto">
-        <p class="etiqueta">Law · Government · Program management · AI</p>
         <h1>Jesús Santillán Gutiérrez</h1>
-        <p class="portada-lema">I solve complex problems where law, institutions and people meet.</p>
-        <p>Lawyer, public administrator and scholar with more than 20 years of experience. I have led government agencies, defended human rights within a university community of more than 40,000 people, and coordinated accreditation and continuous-improvement processes. Today I bring that experience together with program management and artificial intelligence.</p>
-        <p>As a dual Mexican and U.S. citizen, I work with public institutions, companies and nonprofit organizations on four fronts: government and conflict management, human rights and compliance, higher-education quality, and AI-enabled program management.</p>
+        <p class="portada-frase">I solve complex problems where law, institutions and people meet.</p>
         <div class="botones">
           <a class="boton boton-principal" href="#contacto">Let’s talk</a>
           <a class="boton" href="#trayectoria">See experience</a>
         </div>
       </div>
-      <img class="portada-foto" src="../img/retrato.jpg" width="900" height="1200" alt="Portrait of Jesús Santillán Gutiérrez">
+    </section>
+
+    <section class="constancias" aria-label="Experience at a glance">
+      <p><strong>University Ombudsman</strong>Defended the human rights of a community of more than 40,000 people (2017–2021).</p>
+      <p><strong>Twice an undersecretary</strong>Of the Interior (2015) and of Police Development and Private Security (2024–2025), in Michoacán.</p>
+      <p><strong>More than 20 years of service</strong>Across government, the university and the training of lawyers.</p>
     </section>
 
     <section id="servicios" class="seccion">
-      <h2>How I can help</h2>
-      <p class="seccion-intro">Four lines of work, each backed by concrete positions and results.</p>
-      <div class="tarjetas">
-        <article class="tarjeta">
-          <h3>Government, security and conflict management</h3>
+      <div class="seccion-cabeza">
+        <h2>How I can help</h2>
+        <p>Lawyer, public administrator and scholar, and a dual Mexican and U.S. citizen. I work with public institutions, companies and nonprofit organizations on four fronts, each backed by concrete positions and results.</p>
+      </div>
+
+      <article class="linea-trabajo">
+        <h3>Government, security and conflict management</h3>
+        <div>
           <ul>
             <li>As Undersecretary of the Interior of Michoacán (<span lang="es">Subsecretario de Gobernación</span>), I resolved social conflicts through negotiation and agreements between the parties, and reorganized several areas of the public administration.</li>
             <li>As Undersecretary for Police Development and Private Security, I led the state’s police career system: recruitment, training, evaluation and promotion.</li>
             <li>I oversaw the regulatory compliance of private security companies and promoted inter-agency cooperation.</li>
           </ul>
-        </article>
-        <article class="tarjeta">
-          <h3>Human rights, transparency and compliance</h3>
+          <a class="enlace-accion" href="#contacto">Let’s talk about government and conflict</a>
+        </div>
+      </article>
+      <article class="linea-trabajo">
+        <h3>Human rights, transparency and compliance</h3>
+        <div>
           <ul>
             <li>University Ombudsman at Universidad Michoacana (2017–2021): I overhauled complaint handling for a community of more than 40,000 people and launched the university’s first permanent human rights seminar.</li>
             <li>Transparency Coordinator at the university: I drafted its first transparency regulations.</li>
             <li>Legal auditor at the Michoacán State Audit Office (<span lang="es">Auditoría Superior de Michoacán</span>): accountability proceedings involving municipalities and public entities.</li>
           </ul>
-        </article>
-        <article class="tarjeta">
-          <h3>Quality and assessment in higher education</h3>
+          <a class="enlace-accion" href="#contacto">Let’s talk about human rights and compliance</a>
+        </div>
+      </article>
+      <article class="linea-trabajo">
+        <h3>Quality and assessment in higher education</h3>
+        <div>
           <ul>
             <li>Responsible for the Law School’s last three accreditations: two national (2017 and 2021) and one international (2021).</li>
             <li>Peer reviewer for CONAED (<span lang="es">Consejo para la Acreditación de la Enseñanza del Derecho</span>), the Mexican accrediting body for law programs, and team coordinator in the assessment of higher-education institutions under the national system SEAES.</li>
             <li>Member of the university’s Institutional Continuous Improvement Committee.</li>
           </ul>
-        </article>
-        <article class="tarjeta">
-          <h3>Program management and AI-driven transformation</h3>
+          <a class="enlace-accion" href="#contacto">Let’s talk about accreditation and quality</a>
+        </div>
+      </article>
+      <article class="linea-trabajo">
+        <h3>Program management and AI-driven transformation</h3>
+        <div>
           <ul>
             <li>Google Project Management Professional Certificate (Google and Coursera), which includes agile project management.</li>
             <li>Google AI Professional Certificate (2026) and the Generative AI Learning Path from Google Cloud.</li>
             <li>Experience leading programs with budgets, teams and multiple offices.</li>
           </ul>
-        </article>
-      </div>
-      <div class="puente">
-        <img src="../img/morelia.jpg" width="1400" height="933" alt="Jesús Santillán in front of Morelia Cathedral" loading="lazy">
-        <div>
-          <h3>A bridge between Mexico and the United States</h3>
-          <p>I was born in Chicago and raised in Morelia. At Universidad Michoacana I fostered ties with Michoacán migrant communities, and today my dual citizenship allows me to work in both countries with companies and organizations that want to build or strengthen binational relationships.</p>
+          <a class="enlace-accion" href="#contacto">Let’s talk about programs and AI</a>
         </div>
+      </article>
+    </section>
+
+    <section class="puente" aria-labelledby="puente-titulo">
+      <img src="../img/retrato.jpg" width="900" height="1200" alt="Portrait of Jesús Santillán Gutiérrez" loading="lazy">
+      <div>
+        <h2 id="puente-titulo">A bridge between Mexico and the United States</h2>
+        <p>I was born in Chicago and raised in Morelia. At Universidad Michoacana I fostered ties with Michoacán migrant communities, and today my dual citizenship allows me to work in both countries with companies and organizations that want to build or strengthen binational relationships.</p>
       </div>
     </section>
 
-    <section id="trayectoria" class="seccion seccion-alterna">
-      <h2>Experience</h2>
-      <ol class="linea">
+    <section id="trayectoria" class="seccion">
+      <div class="seccion-cabeza"><h2>Experience</h2></div>
+      <ol class="trayectoria">
         <li><span class="fecha">2022 – present</span><div><strong>Associate Professor-Researcher, Level C</strong> (<span lang="es">Profesor e Investigador Asociado «C»</span>), <span lang="es">Facultad de Derecho y Ciencias Sociales</span> (School of Law and Social Sciences), Universidad Michoacana de San Nicolás de Hidalgo (UMSNH). I train legal professionals with an emphasis on critical thinking and human rights, at the undergraduate and graduate levels.</div></li>
         <li><span class="fecha">2024 – 2025</span><div><strong>Undersecretary for Police Development and Private Security</strong> (<span lang="es">Subsecretario de Desarrollo Policial y Seguridad Privada</span>), Government of the State of Michoacán.</div></li>
         <li><span class="fecha">2017 – 2021</span><div><strong>University Ombudsman</strong>, <span lang="es">Defensoría de los Derechos Humanos Universitarios Nicolaitas</span> (university human rights office), UMSNH, appointed by the University Council.</div></li>
@@ -138,8 +159,8 @@
       </ol>
     </section>
 
-    <section id="formacion" class="seccion">
-      <h2>Education and certifications</h2>
+    <section id="formacion" class="seccion seccion-arena">
+      <div class="seccion-cabeza"><h2>Education and certifications</h2></div>
       <div class="columnas">
         <div>
           <h3>Education</h3>
@@ -164,35 +185,59 @@
       </div>
     </section>
 
-    <section id="academia" class="seccion seccion-alterna">
-      <h2>Teaching, publications and academic life</h2>
-      <div class="academia">
+    <section id="publicaciones" class="seccion">
+      <div class="seccion-cabeza">
+        <h2>Publications and academic life</h2>
+        <p>The books can be read in full online (in Spanish).</p>
+      </div>
+      <div class="recursos">
         <div>
-          <h3>Teaching</h3>
-          <p>I teach Constitutional Law, General Theory of Evidence, Legal Transactions, Legal History, Private International Law and Legal Ethics, among other courses. I have supervised more than 20 research projects through which my students earned their law degrees, and I serve as reviewer and examining-committee member for master’s theses.</p>
-          <h3>Publications</h3>
-          <ul class="lista">
-            <li>Editor and co-author, with Martha Patricia Acevedo García, of <em lang="es">Diálogos universitarios sobre derechos humanos</em> (University Dialogues on Human Rights), vol. II, Universidad Michoacana de San Nicolás de Hidalgo, Morelia, 2019. <a href="https://drive.google.com/file/d/1nTsuMt3eqCWhXkxpiI0dmTQGcL22q3Pg/view" target="_blank" rel="noopener">Read the book (PDF, in Spanish)</a></li>
-            <li>Editor, with Martha Patricia Acevedo García, of <em lang="es">Diálogos universitarios sobre derechos humanos</em> (University Dialogues on Human Rights), Universidad Michoacana de San Nicolás de Hidalgo, Morelia, 2017. <a href="https://drive.google.com/file/d/1p8MjPABNBnMXtDRWCu8APgrEm_gysEZX/view" target="_blank" rel="noopener">Read the book (PDF, in Spanish)</a></li>
-            <li>Co-author of “Deporte y género: la construcción de la cultura de paz en la juventud” (Sport and Gender: Building a Culture of Peace among Young People), in María Elena Pineda Solorio, María Teresa Vizcaíno López and Raúl Carrera Castillo (eds.), <em lang="es">La cultura de paz como contrapeso a la violencia</em>, Mexico, 2018. <a href="https://drive.google.com/file/d/1eehXJpoGyaLAF_DH6K9YCYIR3AMzJ6Wm/view" target="_blank" rel="noopener">Read the book (PDF, in Spanish)</a></li>
-          </ul>
-          <p>The books are available on the <a href="https://fdcs.umich.mx/facultad/publicaciones" target="_blank" rel="noopener">publications page of the School of Law and Social Sciences</a> (in Spanish).</p>
-          <h3>Peer review and academic service</h3>
-          <ul class="lista">
-            <li>Speaker at the 19th International Congress of Philosophy, Universidad Autónoma de Aguascalientes.</li>
-            <li>Review committee member for the research colloquia of the UMSNH Master of Laws program (2024).</li>
-            <li>Manuscript reviewer for the UMSNH Editorial Board (2024).</li>
-            <li>Contributor to the revision of the UMSNH law degree curriculum.</li>
-          </ul>
+          <div class="obra">
+            <p class="obra-titulo"><em lang="es">Diálogos universitarios sobre derechos humanos</em>, vol. II</p>
+            <p class="obra-datos">University Dialogues on Human Rights. Editor and co-author, with Martha Patricia Acevedo García. Universidad Michoacana de San Nicolás de Hidalgo, Morelia, 2019.</p>
+            <a href="https://drive.google.com/file/d/1nTsuMt3eqCWhXkxpiI0dmTQGcL22q3Pg/view" target="_blank" rel="noopener">Read the book (PDF)</a>
+          </div>
+          <div class="obra">
+            <p class="obra-titulo"><em lang="es">Diálogos universitarios sobre derechos humanos</em></p>
+            <p class="obra-datos">University Dialogues on Human Rights. Editor, with Martha Patricia Acevedo García. Universidad Michoacana de San Nicolás de Hidalgo, Morelia, 2017.</p>
+            <a href="https://drive.google.com/file/d/1p8MjPABNBnMXtDRWCu8APgrEm_gysEZX/view" target="_blank" rel="noopener">Read the book (PDF)</a>
+          </div>
+          <div class="obra">
+            <p class="obra-titulo" lang="es">«Deporte y género: la construcción de la cultura de paz en la juventud»</p>
+            <p class="obra-datos">Sport and Gender: Building a Culture of Peace among Young People. Co-author, in María Elena Pineda Solorio, María Teresa Vizcaíno López and Raúl Carrera Castillo (eds.), <em lang="es">La cultura de paz como contrapeso a la violencia</em>, Mexico, 2018.</p>
+            <a href="https://drive.google.com/file/d/1eehXJpoGyaLAF_DH6K9YCYIR3AMzJ6Wm/view" target="_blank" rel="noopener">Read the book (PDF)</a>
+          </div>
+          <p class="recursos-mas">More books from the School on its <a href="https://fdcs.umich.mx/facultad/publicaciones" target="_blank" rel="noopener">publications page of the School of Law and Social Sciences</a> (in Spanish).</p>
+
+          <div class="vida-academica">
+            <h3>Peer review and academic service</h3>
+            <ul class="lista">
+              <li>Speaker at the 19th International Congress of Philosophy, Universidad Autónoma de Aguascalientes.</li>
+              <li>Review committee member for the research colloquia of the UMSNH Master of Laws program (2024).</li>
+              <li>Manuscript reviewer for the UMSNH Editorial Board (2024).</li>
+              <li>Contributor to the revision of the UMSNH law degree curriculum.</li>
+            </ul>
+          </div>
         </div>
-        <div class="academia-fotos">
+        <figure class="recursos-foto">
           <img src="../img/conferencia.jpg" width="1200" height="825" alt="Jesús Santillán at the podium during an academic event at Universidad Michoacana" loading="lazy">
-          <img src="../img/docencia.jpg" width="600" height="1300" alt="Jesús Santillán teaching a class" loading="lazy">
+          <figcaption>At an academic event at Universidad Michoacana.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="docencia" class="seccion seccion-arena">
+      <div class="docencia">
+        <img src="../img/docencia.jpg" width="600" height="1300" alt="Jesús Santillán teaching a class" loading="lazy">
+        <div>
+          <h2>Teaching</h2>
+          <p>I teach Constitutional Law, General Theory of Evidence, Legal Transactions, Legal History, Private International Law and Legal Ethics, among other courses.</p>
+          <p>I have supervised more than 20 research projects through which my students earned their law degrees, and I serve as reviewer and examining-committee member for master’s theses.</p>
         </div>
       </div>
     </section>
 
-    <section id="contacto" class="seccion contacto">
+    <section id="contacto" class="contacto sobre-oscuro">
       <h2>Let’s talk</h2>
       <p>Tell me briefly what your organization needs, and I will reply by email.</p>
       <div class="botones">
@@ -215,6 +260,26 @@
       var correo = a.dataset.u + '@' + a.dataset.d;
       a.href = 'mailto:' + correo;
       a.textContent = correo;
+    })();
+    /* Aviso de idioma: si el idioma principal del navegador es el de la otra versión, la sugiere una sola vez.
+       No redirige: Google recomienda no redirigir según el idioma del visitante. */
+    (function () {
+      var aviso = document.getElementById('aviso-idioma');
+      if (!aviso) return;
+      var guardado = null;
+      try { guardado = localStorage.getItem('idioma-elegido'); } catch (e) {}
+      function recordar(valor) { try { localStorage.setItem('idioma-elegido', valor); } catch (e) {} }
+      var idiomas = navigator.languages || [navigator.language || ''];
+      var principal = String(idiomas[0] || '').toLowerCase();
+      if (!guardado && principal.indexOf(aviso.dataset.sugiere) === 0) {
+        aviso.hidden = false;
+        document.documentElement.style.setProperty('--alto-aviso', aviso.offsetHeight + 'px');
+      }
+      document.getElementById('aviso-cerrar').addEventListener('click', function () { recordar(aviso.dataset.actual); aviso.hidden = true; });
+      var enlaces = document.querySelectorAll('a[hreflang]');
+      for (var i = 0; i < enlaces.length; i++) {
+        enlaces[i].addEventListener('click', function () { recordar(aviso.dataset.sugiere); });
+      }
     })();
   </script>
 </body>

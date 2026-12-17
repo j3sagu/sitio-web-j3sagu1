@@ -20,7 +20,7 @@
   <link rel="alternate" hreflang="es-MX" href="https://sitio-web-j3sagu1.vercel.app/">
   <link rel="alternate" hreflang="en" href="https://sitio-web-j3sagu1.vercel.app/en/">
   <link rel="alternate" hreflang="x-default" href="https://sitio-web-j3sagu1.vercel.app/">
-  <meta name="theme-color" content="#2C3930">
+  <meta name="theme-color" content="#18201B">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="img/icono-180.png" type="image/png" sizes="180x180">
   <link rel="apple-touch-icon" href="img/icono-180.png">
@@ -47,84 +47,105 @@
   <link rel="stylesheet" href="styles/style.css">
 </head>
 <body>
+  <div class="aviso-idioma" id="aviso-idioma" lang="en" data-sugiere="en" data-actual="es" hidden>
+    <p>This site is also available in English.</p>
+    <a href="en/" hreflang="en">Read in English</a>
+    <button type="button" id="aviso-cerrar" aria-label="Close this notice and stay in Spanish">Stay in Spanish</button>
+  </div>
   <a class="saltar" href="#contenido">Saltar al contenido</a>
   <header class="barra">
     <a class="barra-nombre" href="#inicio">Jesús Santillán</a>
     <nav class="barra-menu" aria-label="Secciones">
       <a href="#servicios">Cómo puedo ayudar</a>
       <a href="#trayectoria">Trayectoria</a>
-      <a href="#formacion">Formación</a>
-      <a href="#academia">Academia</a>
+      <a href="#publicaciones">Publicaciones</a>
       <a href="en/" hreflang="en" lang="en">English</a>
-      <a href="#contacto" class="barra-contacto">Contacto</a>
+      <a href="#contacto">Contacto</a>
     </nav>
   </header>
 
   <main id="contenido">
-    <section id="inicio" class="portada">
+    <section id="inicio" class="portada sobre-oscuro">
+      <img class="portada-foto" src="img/morelia.jpg" width="1400" height="933" alt="Jesús Santillán Gutiérrez frente a la Catedral de Morelia" fetchpriority="high">
       <div class="portada-texto">
-        <p class="etiqueta">Derecho · Gobierno · Gestión de programas · IA</p>
         <h1>Jesús Santillán Gutiérrez</h1>
-        <p class="portada-lema">Resuelvo problemas complejos donde se cruzan la ley, las instituciones y las personas.</p>
-        <p>Abogado, gestor público y académico con más de 20 años de experiencia. He dirigido áreas de gobierno, defendido los derechos humanos dentro de una universidad de más de 40,000 personas y coordinado procesos de acreditación y mejora continua. Hoy uno esa experiencia con la gestión de programas y la inteligencia artificial.</p>
-        <p>Con doble nacionalidad mexicana y estadounidense, acompaño a instituciones públicas, empresas y organizaciones sociales en cuatro frentes: gobierno y gestión de conflictos, derechos humanos y cumplimiento, calidad de la educación superior, y gestión de programas con inteligencia artificial.</p>
+        <p class="portada-frase">Resuelvo problemas complejos donde se cruzan la ley, las instituciones y las personas.</p>
         <div class="botones">
           <a class="boton boton-principal" href="#contacto">Conversemos</a>
           <a class="boton" href="#trayectoria">Ver trayectoria</a>
         </div>
       </div>
-      <img class="portada-foto" src="img/retrato.jpg" width="900" height="1200" alt="Retrato de Jesús Santillán Gutiérrez">
+    </section>
+
+    <section class="constancias" aria-label="Trayectoria en breve">
+      <p><strong>Ombudsman universitario</strong>Defensor de los derechos humanos de una comunidad de más de 40,000 personas (2017–2021).</p>
+      <p><strong>Dos veces subsecretario</strong>De Gobernación (2015) y de Desarrollo Policial y Seguridad Privada (2024–2025), en Michoacán.</p>
+      <p><strong>Más de 20 años de servicio</strong>Entre el gobierno, la universidad y la formación de abogados.</p>
     </section>
 
     <section id="servicios" class="seccion">
-      <h2>Cómo puedo ayudar</h2>
-      <p class="seccion-intro">Cuatro líneas de trabajo, cada una respaldada por cargos y resultados concretos.</p>
-      <div class="tarjetas">
-        <article class="tarjeta">
-          <h3>Gobierno, seguridad y gestión de conflictos</h3>
+      <div class="seccion-cabeza">
+        <h2>Cómo puedo ayudar</h2>
+        <p>Abogado, gestor público y académico, con doble nacionalidad mexicana y estadounidense. Acompaño a instituciones públicas, empresas y organizaciones sociales en cuatro frentes, cada uno respaldado por cargos y resultados concretos.</p>
+      </div>
+
+      <article class="linea-trabajo">
+        <h3>Gobierno, seguridad y gestión de conflictos</h3>
+        <div>
           <ul>
             <li>Como Subsecretario de Gobernación, resolví conflictos sociales en Michoacán mediante negociación y acuerdos entre las partes, y reorganicé áreas de la administración pública.</li>
             <li>Como Subsecretario de Desarrollo Policial y Seguridad Privada, dirigí la carrera policial del estado: reclutamiento, formación, evaluación y promoción.</li>
             <li>Supervisé el cumplimiento normativo de las empresas de seguridad privada e impulsé la cooperación entre instituciones.</li>
           </ul>
-        </article>
-        <article class="tarjeta">
-          <h3>Derechos humanos, transparencia y cumplimiento</h3>
+          <a class="enlace-accion" href="#contacto">Conversemos sobre gobierno y conflictos</a>
+        </div>
+      </article>
+      <article class="linea-trabajo">
+        <h3>Derechos humanos, transparencia y cumplimiento</h3>
+        <div>
           <ul>
             <li>Ombudsman de la Universidad Michoacana (2017–2021): rediseñé la atención a quejas en una comunidad de más de 40,000 personas y creé el primer seminario permanente de derechos humanos de la universidad.</li>
             <li>Coordinador de Transparencia de la UMSNH: redacté su primer reglamento de transparencia.</li>
             <li>Auditor jurídico en la Auditoría Superior de Michoacán: procedimientos de responsabilidad en ayuntamientos y entidades públicas.</li>
           </ul>
-        </article>
-        <article class="tarjeta">
-          <h3>Calidad y evaluación de la educación superior</h3>
+          <a class="enlace-accion" href="#contacto">Conversemos sobre derechos humanos y cumplimiento</a>
+        </div>
+      </article>
+      <article class="linea-trabajo">
+        <h3>Calidad y evaluación de la educación superior</h3>
+        <div>
           <ul>
             <li>Responsable de las tres últimas acreditaciones de la Facultad de Derecho de la UMSNH: dos nacionales (2017 y 2021) y una internacional (2021).</li>
             <li>Par evaluador del Consejo para la Acreditación de la Enseñanza del Derecho (CONAED) y coordinador de equipo en la evaluación de instituciones de educación superior del SEAES.</li>
             <li>Miembro del Comité Institucional de Mejora Continua de la UMSNH.</li>
           </ul>
-        </article>
-        <article class="tarjeta">
-          <h3>Gestión de programas y transformación con IA</h3>
+          <a class="enlace-accion" href="#contacto">Conversemos sobre acreditación y calidad</a>
+        </div>
+      </article>
+      <article class="linea-trabajo">
+        <h3>Gestión de programas y transformación con IA</h3>
+        <div>
           <ul>
             <li>Certificado profesional Google Project Management (Google y Coursera), que incluye gestión ágil de proyectos.</li>
             <li>Certificado profesional Google AI (2026) y ruta de aprendizaje en IA generativa de Google Cloud.</li>
             <li>Experiencia dirigiendo programas con presupuesto, equipos y varias oficinas a cargo.</li>
           </ul>
-        </article>
-      </div>
-      <div class="puente">
-        <img src="img/morelia.jpg" width="1400" height="933" alt="Jesús Santillán frente a la Catedral de Morelia" loading="lazy">
-        <div>
-          <h3>Un puente entre México y Estados Unidos</h3>
-          <p>Nací en Chicago y me formé en Morelia. Desde la Universidad Michoacana fomenté vínculos con comunidades de michoacanos migrantes, y hoy mi doble nacionalidad me permite trabajar en ambos países con empresas y organizaciones que quieran establecer o fortalecer relaciones binacionales.</p>
+          <a class="enlace-accion" href="#contacto">Conversemos sobre programas e IA</a>
         </div>
+      </article>
+    </section>
+
+    <section class="puente" aria-labelledby="puente-titulo">
+      <img src="img/retrato.jpg" width="900" height="1200" alt="Retrato de Jesús Santillán Gutiérrez" loading="lazy">
+      <div>
+        <h2 id="puente-titulo">Un puente entre México y Estados Unidos</h2>
+        <p>Nací en Chicago y me formé en Morelia. Desde la Universidad Michoacana fomenté vínculos con comunidades de michoacanos migrantes, y hoy mi doble nacionalidad me permite trabajar en ambos países con empresas y organizaciones que quieran establecer o fortalecer relaciones binacionales.</p>
       </div>
     </section>
 
-    <section id="trayectoria" class="seccion seccion-alterna">
-      <h2>Trayectoria</h2>
-      <ol class="linea">
+    <section id="trayectoria" class="seccion">
+      <div class="seccion-cabeza"><h2>Trayectoria</h2></div>
+      <ol class="trayectoria">
         <li><span class="fecha">2022 – hoy</span><div><strong>Profesor e investigador asociado «C»</strong>, Facultad de Derecho y Ciencias Sociales, UMSNH. Formo profesionales del Derecho con orientación al pensamiento crítico y los derechos humanos, en licenciatura y posgrado.</div></li>
         <li><span class="fecha">2024 – 2025</span><div><strong>Subsecretario de Desarrollo Policial y Seguridad Privada</strong>, Gobierno del Estado de Michoacán.</div></li>
         <li><span class="fecha">2017 – 2021</span><div><strong>Ombudsman universitario</strong>, Defensoría de los Derechos Humanos Universitarios Nicolaitas, UMSNH, por nombramiento del H. Consejo Universitario.</div></li>
@@ -138,8 +159,8 @@
       </ol>
     </section>
 
-    <section id="formacion" class="seccion">
-      <h2>Formación y certificaciones</h2>
+    <section id="formacion" class="seccion seccion-arena">
+      <div class="seccion-cabeza"><h2>Formación y certificaciones</h2></div>
       <div class="columnas">
         <div>
           <h3>Formación académica</h3>
@@ -164,35 +185,59 @@
       </div>
     </section>
 
-    <section id="academia" class="seccion seccion-alterna">
-      <h2>Docencia, publicaciones y vida académica</h2>
-      <div class="academia">
+    <section id="publicaciones" class="seccion">
+      <div class="seccion-cabeza">
+        <h2>Publicaciones y vida académica</h2>
+        <p>Los libros pueden leerse completos en línea.</p>
+      </div>
+      <div class="recursos">
         <div>
-          <h3>Docencia</h3>
-          <p>Imparto Derecho Constitucional, Teoría General de la Prueba, Negocios Jurídicos, Historia del Derecho, Derecho Internacional Privado y Ética de la Profesión Jurídica, entre otras asignaturas. He dirigido más de 20 trabajos de investigación con los que mis estudiantes obtuvieron su título de licenciatura, y participo como revisor y sinodal en tesis de maestría.</p>
-          <h3>Publicaciones</h3>
-          <ul class="lista">
-            <li>Coordinador y coautor, con Martha Patricia Acevedo García, de <em>Diálogos universitarios sobre derechos humanos</em>, vol. II, Universidad Michoacana de San Nicolás de Hidalgo, Morelia, 2019. <a href="https://drive.google.com/file/d/1nTsuMt3eqCWhXkxpiI0dmTQGcL22q3Pg/view" target="_blank" rel="noopener">Leer el libro (PDF)</a></li>
-            <li>Coordinador, con Martha Patricia Acevedo García, de <em>Diálogos universitarios sobre derechos humanos</em>, Universidad Michoacana de San Nicolás de Hidalgo, Morelia, 2017. <a href="https://drive.google.com/file/d/1p8MjPABNBnMXtDRWCu8APgrEm_gysEZX/view" target="_blank" rel="noopener">Leer el libro (PDF)</a></li>
-            <li>Coautor de «Deporte y género: la construcción de la cultura de paz en la juventud», en María Elena Pineda Solorio, María Teresa Vizcaíno López y Raúl Carrera Castillo (coords.), <em>La cultura de paz como contrapeso a la violencia</em>, México, 2018. <a href="https://drive.google.com/file/d/1eehXJpoGyaLAF_DH6K9YCYIR3AMzJ6Wm/view" target="_blank" rel="noopener">Leer el libro (PDF)</a></li>
-          </ul>
-          <p>Las obras están disponibles en la página de <a href="https://fdcs.umich.mx/facultad/publicaciones" target="_blank" rel="noopener">publicaciones de la Facultad de Derecho y Ciencias Sociales</a>.</p>
-          <h3>Evaluación y vida académica</h3>
-          <ul class="lista">
-            <li>Ponente en el 19.º Congreso Internacional de Filosofía, Universidad Autónoma de Aguascalientes.</li>
-            <li>Comité evaluador de los coloquios de investigación de la Maestría en Derecho, UMSNH (2024).</li>
-            <li>Dictaminador de obra del Consejo Editorial de la UMSNH (2024).</li>
-            <li>Participación en la actualización del plan de estudios de la licenciatura en Derecho de la UMSNH.</li>
-          </ul>
+          <div class="obra">
+            <p class="obra-titulo"><em>Diálogos universitarios sobre derechos humanos</em>, vol. II</p>
+            <p class="obra-datos">Coordinador y coautor, con Martha Patricia Acevedo García. Universidad Michoacana de San Nicolás de Hidalgo, Morelia, 2019.</p>
+            <a href="https://drive.google.com/file/d/1nTsuMt3eqCWhXkxpiI0dmTQGcL22q3Pg/view" target="_blank" rel="noopener">Leer el libro (PDF)</a>
+          </div>
+          <div class="obra">
+            <p class="obra-titulo"><em>Diálogos universitarios sobre derechos humanos</em></p>
+            <p class="obra-datos">Coordinador, con Martha Patricia Acevedo García. Universidad Michoacana de San Nicolás de Hidalgo, Morelia, 2017.</p>
+            <a href="https://drive.google.com/file/d/1p8MjPABNBnMXtDRWCu8APgrEm_gysEZX/view" target="_blank" rel="noopener">Leer el libro (PDF)</a>
+          </div>
+          <div class="obra">
+            <p class="obra-titulo">«Deporte y género: la construcción de la cultura de paz en la juventud»</p>
+            <p class="obra-datos">Coautor, en María Elena Pineda Solorio, María Teresa Vizcaíno López y Raúl Carrera Castillo (coords.), <em>La cultura de paz como contrapeso a la violencia</em>, México, 2018.</p>
+            <a href="https://drive.google.com/file/d/1eehXJpoGyaLAF_DH6K9YCYIR3AMzJ6Wm/view" target="_blank" rel="noopener">Leer el libro (PDF)</a>
+          </div>
+          <p class="recursos-mas">Más obras de la Facultad en su página de <a href="https://fdcs.umich.mx/facultad/publicaciones" target="_blank" rel="noopener">publicaciones de la Facultad de Derecho y Ciencias Sociales</a>.</p>
+
+          <div class="vida-academica">
+            <h3>Evaluación y vida académica</h3>
+            <ul class="lista">
+              <li>Ponente en el 19.º Congreso Internacional de Filosofía, Universidad Autónoma de Aguascalientes.</li>
+              <li>Comité evaluador de los coloquios de investigación de la Maestría en Derecho, UMSNH (2024).</li>
+              <li>Dictaminador de obra del Consejo Editorial de la UMSNH (2024).</li>
+              <li>Participación en la actualización del plan de estudios de la licenciatura en Derecho de la UMSNH.</li>
+            </ul>
+          </div>
         </div>
-        <div class="academia-fotos">
+        <figure class="recursos-foto">
           <img src="img/conferencia.jpg" width="1200" height="825" alt="Jesús Santillán en el podio de un acto académico de la Universidad Michoacana" loading="lazy">
-          <img src="img/docencia.jpg" width="600" height="1300" alt="Jesús Santillán impartiendo clase en un aula" loading="lazy">
+          <figcaption>En un acto académico de la Universidad Michoacana.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="docencia" class="seccion seccion-arena">
+      <div class="docencia">
+        <img src="img/docencia.jpg" width="600" height="1300" alt="Jesús Santillán impartiendo clase en un aula" loading="lazy">
+        <div>
+          <h2>Docencia</h2>
+          <p>Imparto Derecho Constitucional, Teoría General de la Prueba, Negocios Jurídicos, Historia del Derecho, Derecho Internacional Privado y Ética de la Profesión Jurídica, entre otras asignaturas.</p>
+          <p>He dirigido más de 20 trabajos de investigación con los que mis estudiantes obtuvieron su título de licenciatura, y participo como revisor y sinodal en tesis de maestría.</p>
         </div>
       </div>
     </section>
 
-    <section id="contacto" class="seccion contacto">
+    <section id="contacto" class="contacto sobre-oscuro">
       <h2>Conversemos</h2>
       <p>Cuénteme brevemente qué necesita su organización y le responderé por correo.</p>
       <div class="botones">
@@ -215,6 +260,26 @@
       var correo = a.dataset.u + '@' + a.dataset.d;
       a.href = 'mailto:' + correo;
       a.textContent = correo;
+    })();
+    /* Aviso de idioma: si el idioma principal del navegador es el de la otra versión, la sugiere una sola vez.
+       No redirige: Google recomienda no redirigir según el idioma del visitante. */
+    (function () {
+      var aviso = document.getElementById('aviso-idioma');
+      if (!aviso) return;
+      var guardado = null;
+      try { guardado = localStorage.getItem('idioma-elegido'); } catch (e) {}
+      function recordar(valor) { try { localStorage.setItem('idioma-elegido', valor); } catch (e) {} }
+      var idiomas = navigator.languages || [navigator.language || ''];
+      var principal = String(idiomas[0] || '').toLowerCase();
+      if (!guardado && principal.indexOf(aviso.dataset.sugiere) === 0) {
+        aviso.hidden = false;
+        document.documentElement.style.setProperty('--alto-aviso', aviso.offsetHeight + 'px');
+      }
+      document.getElementById('aviso-cerrar').addEventListener('click', function () { recordar(aviso.dataset.actual); aviso.hidden = true; });
+      var enlaces = document.querySelectorAll('a[hreflang]');
+      for (var i = 0; i < enlaces.length; i++) {
+        enlaces[i].addEventListener('click', function () { recordar(aviso.dataset.sugiere); });
+      }
     })();
   </script>
 </body>
